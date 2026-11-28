@@ -23,6 +23,12 @@ Other commands:
 | `npm run build` | Produces an optimised production build in `dist/` |
 | `npm run preview` | Serves the `dist/` build locally to check it |
 
+## Live demo (GitHub Pages)
+
+Every push to this branch or `main` runs `.github/workflows/deploy-sentinel.yml`, which builds the app
+and publishes it to **https://lazynk15.github.io/RANDOM-PROJECT/**.
+One-time setup: repo **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+
 ## Dependencies
 
 | Package | Why |

@@ -9,7 +9,8 @@ import './styles/global.css';
 // Entry point. Providers wrap the app so every component can reach shared state.
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <BrowserRouter>
+    {/* basename keeps routes working when the app is hosted under a sub-path (GitHub Pages). */}
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <FleetProvider>
         <ToastProvider>
           <App />
